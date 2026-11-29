@@ -3,7 +3,7 @@
 </p>
 
 ### about
-i'm mvdusr, i'm building minecraft cheats, network tools, and small scripts for PowerShell or bash. into high-level stuff and automating boring shit.
+i'm mvdusr, i'm building minecraft cheats, network tools, windows tools, and small scripts for PowerShell or bash. into high-level stuff and automating boring shit.
 
 [discord](https://discord.com/users/1273543576155979834) • [telegram](https://t.me/mvdusr)
 
