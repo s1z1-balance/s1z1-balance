@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/s1z1-balance/s1z1-balance/main/.github/workflows/discord-banner-mvdusr.png" alt="mvdusr" width="100%">
+ <img width="725" height="200" alt="image0" src="https://github.com/user-attachments/assets/8c5485c1-590d-4c99-8951-7885ff11eb18" />
 </p>
 
 ### about
